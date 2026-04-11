@@ -16,7 +16,7 @@ A fun and interactive **Random Number Guessing Game** built with **HTML, CSS, an
 - JavaScript (Vanilla)
 
 ## 🔗 Live Demo
-Check it live here: [GitHub Pages link (coming soon)]
+Check it live here: [https://msaleemdev.github.io/number_guessing_game/]
 
 ## 💡 Learning Points
 - DOM manipulation & event handling
